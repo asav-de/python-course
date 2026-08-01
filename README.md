@@ -5,11 +5,9 @@ Learning materials, examples, and homework assignments for a Python course.
 ## Project structure
 
 - `lessons/` - course lessons organized by number and topic;
-- `topics/` - examples covering individual Python topics;
-- `homework/` - homework assignments and source archives;
-- `my_package/`, `school/` - example Python packages;
-- `main.py` - an example of working with modules and packages.
-
+- `topics/` - additional examples covering individual Python topics;
+- `homework/modules_and_packages/` - homework covering modules and packages;
+- `homework/archives/` - original homework archives.
 ## Virtual environment
 
 Create a virtual environment:
@@ -29,7 +27,7 @@ Activate it in PowerShell:
 Run commands from the project root:
 
 ```powershell
-python main.py
+python -X utf8 homework/modules_and_packages/main.py
 python lessons/lesson_01_basics.py
 python topics/collections.py
 ```
