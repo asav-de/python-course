@@ -4,7 +4,7 @@
 
 from typing import TypeVar, Generic
 
-from day_12 import Circle, Rectangle, Shape
+from lesson_12_oop import Circle, Rectangle, Shape
 
 T = TypeVar("T")
 

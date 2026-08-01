@@ -1,35 +1,35 @@
 # Python Course
 
-Учебные материалы, примеры и домашние задания по Python.
+Learning materials, examples, and homework assignments for a Python course.
 
-## Структура проекта
+## Project structure
 
-- `lessons/` — занятия, сгруппированные по дням;
-- `topics/` — примеры по отдельным темам Python;
-- `homework/` — домашние задания и исходные архивы;
-- `my_package/`, `school/` — учебные Python-пакеты;
-- `main.py` — пример работы с модулями и пакетами.
+- `lessons/` - course lessons organized by number and topic;
+- `topics/` - examples covering individual Python topics;
+- `homework/` - homework assignments and source archives;
+- `my_package/`, `school/` - example Python packages;
+- `main.py` - an example of working with modules and packages.
 
-## Виртуальное окружение
+## Virtual environment
 
-Создать окружение:
+Create a virtual environment:
 
 ```powershell
 python -m venv .venv
 ```
 
-Активировать в PowerShell:
+Activate it in PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-## Запуск
+## Running the examples
 
-Запускайте команды из корня проекта:
+Run commands from the project root:
 
 ```powershell
 python main.py
-python lessons/day_01.py
+python lessons/lesson_01_basics.py
 python topics/collections.py
 ```
